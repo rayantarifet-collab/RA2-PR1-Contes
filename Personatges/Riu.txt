@@ -1,2 +1,5 @@
 Nom: Riu
 Màgia: Aigua
+
+Història:
+Riu és un jove mag que controla l'aigua dels rius del regne.
