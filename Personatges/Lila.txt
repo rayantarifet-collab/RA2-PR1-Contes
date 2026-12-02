@@ -1,2 +1,5 @@
 Nom: Lila
 Màgia: Natura
+
+Història:
+Lila és una fada del bosc que parla amb les plantes.
