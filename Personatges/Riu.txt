@@ -1,1 +1,2 @@
-Personatge pendent de definir
+Nom: Riu
+Màgia: Aigua
